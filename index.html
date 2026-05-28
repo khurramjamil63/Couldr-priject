@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Switch to solar and cut your electricity bill by up to 70%. Get a free, no-obligation custom savings estimate in minutes." />
+  <meta name="theme-color" content="#0b3d2e" />
+  <title>SunVault Solar — Slash Your Power Bill with Clean Energy</title>
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="SunVault Solar — Slash Your Power Bill" />
+  <meta property="og:description" content="Get a free custom solar savings estimate in minutes. $0 down options available." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement bar -->
+  <div class="topbar">
+    <p>☀️ Limited-time: Federal solar tax credit covers up to <strong>30%</strong> of your install. Lock in 2026 pricing.</p>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="SunVault Solar home">
+        <span class="brand-mark" aria-hidden="true">◐</span>
+        <span class="brand-name">SunVault<span>Solar</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#benefits">Why Solar</a>
+        <a href="#how">How It Works</a>
+        <a href="#calculator">Savings</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-sm btn-primary nav-cta" href="#quote">Get Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Trusted by 12,000+ homeowners</span>
+        <h1>Cut your electricity bill by up to <span class="hl">70%</span> with rooftop solar.</h1>
+        <p class="lede">
+          Find out exactly how much you could save — with a free, no-pressure custom
+          estimate built for your home and energy use. $0-down financing available.
+        </p>
+        <ul class="hero-points">
+          <li>✓ Free, no-obligation estimate</li>
+          <li>✓ $0 down &amp; flexible financing</li>
+          <li>✓ 25-year performance warranty</li>
+        </ul>
+        <div class="hero-trust">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <span>4.9/5 from 2,300+ verified reviews</span>
+        </div>
+      </div>
+
+      <!-- Lead capture form -->
+      <div class="quote-card" id="quote">
+        <div class="quote-head">
+          <h2>Get your free savings estimate</h2>
+          <p>Takes 60 seconds. No credit card required.</p>
+        </div>
+        <form id="lead-form" class="lead-form" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Jordan Rivera" required />
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@email.com" required />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(555) 123-4567" required />
+              <small class="error" data-for="phone"></small>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="zip">ZIP code</label>
+              <input type="text" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="90210" required />
+              <small class="error" data-for="zip"></small>
+            </div>
+            <div class="field">
+              <label for="bill">Avg. monthly power bill</label>
+              <select id="bill" name="bill" required>
+                <option value="" disabled selected>Select range</option>
+                <option value="90">Under $100</option>
+                <option value="150">$100 – $200</option>
+                <option value="250">$200 – $300</option>
+                <option value="350">$300 – $400</option>
+                <option value="450">$400+</option>
+              </select>
+              <small class="error" data-for="bill"></small>
+            </div>
+          </div>
+          <div class="field field-check">
+            <label class="checkbox">
+              <input type="checkbox" id="owner" name="owner" required />
+              <span>I own my home (required for installation)</span>
+            </label>
+            <small class="error" data-for="owner"></small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            Show My Savings →
+          </button>
+          <p class="form-fineprint">
+            By submitting you agree to be contacted about solar offers. We never sell your data.
+          </p>
+        </form>
+
+        <!-- Success state -->
+        <div class="quote-success" id="quote-success" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <h3>You're all set, <span id="success-name">there</span>!</h3>
+          <p>A solar specialist will reach out within one business day with your custom estimate.</p>
+          <p class="success-estimate" id="success-estimate"></p>
+          <a href="#calculator" class="btn btn-ghost btn-block">Explore your savings while you wait →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos / trust strip -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos-label">As featured in</p>
+      <div class="logos-row" aria-hidden="true">
+        <span>EcoWatch</span>
+        <span>GreenTech</span>
+        <span>HomeEnergy</span>
+        <span>SolarToday</span>
+        <span>CleanFuture</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section" id="benefits">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why homeowners switch</span>
+        <h2>Solar pays you back — month after month.</h2>
+        <p>Lower bills, energy independence, and a cleaner footprint. Here's what you get.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">💰</div>
+          <h3>Lower monthly bills</h3>
+          <p>Most customers cut their electricity costs by 50–70% and lock in predictable energy pricing for decades.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🏦</div>
+          <h3>30% federal tax credit</h3>
+          <p>Claim up to 30% of your system cost back through the federal solar Investment Tax Credit.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🏠</div>
+          <h3>Boost home value</h3>
+          <p>Homes with solar sell faster and for more — adding an average of 4% to resale value.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🔋</div>
+          <h3>Backup &amp; independence</h3>
+          <p>Pair with battery storage to keep the lights on during outages and rely less on the grid.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🌱</div>
+          <h3>Cleaner planet</h3>
+          <p>A typical install offsets ~100 tons of CO₂ over its lifetime — like planting 2,500 trees.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>25-year warranty</h3>
+          <p>Industry-leading panels backed by a 25-year performance and equipment warranty.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section-alt" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Simple from start to switch-on</span>
+        <h2>Going solar in 4 easy steps</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">1</div>
+          <h3>Get your estimate</h3>
+          <p>Share a few details and we'll model your roof, sun exposure, and potential savings.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">2</div>
+          <h3>Custom design</h3>
+          <p>A specialist designs a system sized to your home and walks you through the numbers.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">3</div>
+          <h3>Professional install</h3>
+          <p>Our certified crews handle permits, paperwork, and a clean install — usually in a day.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">4</div>
+          <h3>Start saving</h3>
+          <p>Flip the switch, watch your meter run backward, and enjoy lower bills for decades.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Savings calculator -->
+  <section class="section" id="calculator">
+    <div class="container calc-grid">
+      <div class="calc-copy">
+        <span class="eyebrow">Instant estimate</span>
+        <h2>See your 25-year savings</h2>
+        <p>Drag the slider to your average monthly electricity bill. We'll estimate your savings based on typical solar offset and utility rate inflation.</p>
+        <div class="slider-wrap">
+          <label for="bill-slider">Average monthly bill: <strong id="bill-value">$200</strong></label>
+          <input type="range" id="bill-slider" min="60" max="600" step="10" value="200" />
+          <div class="slider-scale"><span>$60</span><span>$600</span></div>
+        </div>
+        <a class="btn btn-primary" href="#quote">Get my exact numbers →</a>
+      </div>
+      <div class="calc-results" aria-live="polite">
+        <div class="result-card highlight">
+          <span class="result-label">Estimated 25-year savings</span>
+          <span class="result-value" id="savings-25">$0</span>
+        </div>
+        <div class="result-row">
+          <div class="result-card">
+            <span class="result-label">Per month</span>
+            <span class="result-value" id="savings-month">$0</span>
+          </div>
+          <div class="result-card">
+            <span class="result-label">Per year</span>
+            <span class="result-value" id="savings-year">$0</span>
+          </div>
+        </div>
+        <div class="result-card">
+          <span class="result-label">CO₂ offset over 25 years</span>
+          <span class="result-value" id="co2-offset">0 tons</span>
+        </div>
+        <p class="calc-disclaimer">Estimates are illustrative and assume ~80% bill offset and 3% annual utility rate increases. Your specialist will provide exact figures.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Real homeowners, real savings</span>
+        <h2>Loved by 12,000+ families</h2>
+      </div>
+      <div class="cards">
+        <article class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"Our bill went from $260 to about $40 a month. The install crew was done in a single afternoon. Wish we'd done it years ago."</p>
+          <footer><strong>Maria &amp; Tom L.</strong> · Phoenix, AZ</footer>
+        </article>
+        <article class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"The estimate was spot-on and there was zero pressure. Added a battery and we sailed through two outages this winter."</p>
+          <footer><strong>Devon R.</strong> · Austin, TX</footer>
+        </article>
+        <article class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"$0 down meant we started saving immediately. The tax credit covered a huge chunk. Couldn't be happier."</p>
+          <footer><strong>Priya S.</strong> · Sacramento, CA</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq-container">
+      <div class="section-head">
+        <span class="eyebrow">Questions, answered</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How much does solar cost?</summary>
+          <p>It varies by home size and energy use, but most systems range from $15,000–$30,000 before incentives. With the 30% federal tax credit and $0-down financing, many homeowners start saving from month one with no upfront cost.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I really save money?</summary>
+          <p>In most cases, yes. Your monthly loan or lease payment is typically lower than your old electricity bill — and once the system is paid off, your power is essentially free for the remaining 15+ years of its life.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if my roof isn't ideal?</summary>
+          <p>We assess shading, orientation, and roof condition during your free estimate. If rooftop isn't a fit, ground-mount and community solar options may be available.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens during a power outage?</summary>
+          <p>A standard grid-tied system shuts off during outages for safety. Add battery storage and your home keeps running on stored solar power when the grid goes down.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is the estimate really free?</summary>
+          <p>100% free with no obligation. We'll show your projected savings and answer questions — there's never any pressure to buy.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Ready to stop overpaying for power?</h2>
+      <p>Join thousands of homeowners already saving with solar. Your free estimate is one click away.</p>
+      <a class="btn btn-light btn-lg" href="#quote">Get My Free Estimate →</a>
+      <p class="cta-note">No cost · No obligation · 60-second form</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="SunVault Solar home">
+          <span class="brand-mark" aria-hidden="true">◐</span>
+          <span class="brand-name">SunVault<span>Solar</span></span>
+        </a>
+        <p>Clean, affordable energy for every home. Licensed &amp; insured solar installers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#benefits">Why Solar</a>
+        <a href="#how">How It Works</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#calculator">Savings Calculator</a>
+        <a href="#faq">FAQ</a>
+        <a href="#quote">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+18005550100">1-800-555-0100</a>
+        <a href="mailto:hello@sunvaultsolar.example">hello@sunvaultsolar.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> SunVault Solar. All rights reserved. This is a demo landing page.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
